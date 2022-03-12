@@ -4,4 +4,6 @@
 
 * <div class="csl-entry">[3]. Verón, J. (2009). <i>Prácticas de Redes</i>.</div>
 
-* <div class="csl-entry">[4]. Microsoft. (2022, March 7). <i>Ping | Microsoft Docs</i>. https://docs.microsoft.com/es-es/windows-server/administration/windows-commands/ping</div>
+* <div class="csl-entry">[4]. Microsoft. (2022, March 7). <i>ping | Microsoft Docs</i>. https://docs.microsoft.com/es-es/windows-server/administration/windows-commands/ping</div>
+
+* <div class="csl-entry">[5]. Microsoft. (2002, March 7). <i>ipconfig | Microsoft Docs</i>. https://docs.microsoft.com/es-es/windows-server/administration/windows-commands/ipconfig</div>
