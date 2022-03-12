@@ -12,8 +12,27 @@ Hicimos las primeras pruebas del comando utilizando ping en el cmd sin más, el 
 
 ![Pingprueba#1](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Pingprueba-%231.PNG?raw=true)
 
+Hay varios parámetros para el comando, la sintaxis siempre es la misma:
 
+> ping [Parámetro 1] [Valor 1] [Parámetro 2] [Valor 2]
 
+Con todos los comandos disponibles quedaría así la sintaxis [4]:
+
+> ping [/t] [/a] [/n <count>] [/l <size>] [/f] [/I <TTL>] [/v <TOS>] [/r <count>] [/s <count>] [{/j <hostlist> | /k <hostlist>}] [/w <timeout>] [/R] [/S <Srcaddr>] [/4] [/6] <targetname>
+
+Podemos cambiar muchas de las características de los mensajes desde [4]:
+* El período de vida agregándole -i [TTL]. Por default es el determinado para el host. El máximo es 255. `Esta opción es útil para evitar que los mensajes estén indefinidamente.`
+* Número de mensajes que queremos que se envíen, solo ingresamos -n [Número de mensajes]. El valor predeterminado es 4.
+* Tamaño del mensaje en bytes, con -l [Tamaño]. El valor predeterminado es 32. Máximo 65.527.
+
+Esos son los que hemos utilizado con mayor frecuencia, hay otros que no cambian algún rasgo del mensaje, sirven para hacer pruebas, como:
+* -t. Hace ping, hasta que interrumpamos o pausemos el proceso. Para detenerlo tendremos que hacer Ctrl+C.
+
+![Pingprueba#2](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Pingprueba-%232.PNG?raw=true)
+
+En estás dos pruebas podemos apreciar como hacemos uso de "-n" y de "-t", enviando mensajes a Google y al localhost respectivamente. Más de nuestras pruebas fueron en los parámetros no explicados anteriormente, aunque no hay cambios apreciables usar algunos de ellos, buscando más allá encontramos que cambian ciertas características al ser enviados por IP.
+
+![Pingprueba#3](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Pingprueba-%233.PNG?raw=true)
 ## 1.1.3
 
 ## 1.1.4
