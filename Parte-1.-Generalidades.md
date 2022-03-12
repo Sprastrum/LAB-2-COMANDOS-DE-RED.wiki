@@ -1,4 +1,4 @@
-### Comandos de Red
+# Comandos de Red
 
 En está sección se documentara las pruebas hechas de los comandos de red en el cmd de Windows con sus respectivas imágenes, además, de suministrar un análisis de los resultados obtenidos, explicaciones de su uso y por ultimo su funcionamiento.
 
