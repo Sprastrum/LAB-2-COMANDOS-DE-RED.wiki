@@ -16,12 +16,18 @@ La sintaxis con completa con los comandos es [5]:
 
 > ipconfig [/allcompartments] [/all] [/renew [<adapter>]] [/release [<adapter>]] [/renew6[<adapter>]] [/release6 [<adapter>]] [/flushdns] [/displaydns] [/registerdns] [/showclassid <adapter>] [/setclassid <adapter> [<classID>]]
 
-Algunos de los parámetros que usamos en las pruebas fueron [3]:
+Algunos de los parámetros que usamos en las pruebas fueron [3] [5]:
 
 * `ipconfig -all`: Nos muestra más cosas que con un `ipconfig`, esta información es de hecho la configuración completa de TCP/IP.
-*
+* `ipconfig -displaydns`: Muestra el cache de de resolución de cliente DNS. Muestra las paginas frecuentemente abiertas.
 
 ![Ipconfigprueba#2](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Ipconfigprueba-%232.PNG?raw=true)
+
+_En está imagen se muestra la información completa del TCP/IP._
+
+![Ipconfigprueba#3](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Ipconfigprueba-%233.PNG?raw=true)
+
+_En está imagen se muestra la que ocurre al hacer `ipconfig -displaydns`._
 
 ## 1.1.2 Ping
 
@@ -52,7 +58,10 @@ Esos son los que hemos utilizado con mayor frecuencia, hay otros que no cambian 
 En estás dos pruebas podemos apreciar como hacemos uso de `ping -n` y de `ping -t`, enviando mensajes a Google y al localhost respectivamente. Más de nuestras pruebas fueron en los parámetros no explicados anteriormente, aunque no hay cambios apreciables usar algunos de ellos, buscando más allá encontramos que cambian ciertas características al ser enviados por IP.
 
 ![Pingprueba#3](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Pingprueba-%233.PNG?raw=true)
-## 1.1.3
+
+## 1.1.3 Tracert
+
+
 
 ## 1.1.4
 
