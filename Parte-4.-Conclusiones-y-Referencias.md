@@ -2,7 +2,7 @@
 
 * <div class="csl-entry">[2]. Martínez, J. (2020, November 2). <i>20 comandos de red más importantes en Windows | OpenWebinars</i>. OpenWebiners. https://openwebinars.net/blog/20-comandos-de-red-mas-importantes-en-windows/</div>
 
-* <div class="csl-entry">[3]. Verón, J. (2009). <i>Prácticas de Redes</i>.</div>
+* <div class="csl-entry">[3]. Verón, J. (2009). <i>Prácticas de Redes</i> (p9-11).</div>
 
 * <div class="csl-entry">[4]. Microsoft. (2022, March 7). <i>ping | Microsoft Docs</i>. https://docs.microsoft.com/es-es/windows-server/administration/windows-commands/ping</div>
 
