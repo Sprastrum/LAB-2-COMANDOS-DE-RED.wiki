@@ -2,6 +2,7 @@
 
 En está sección se documentara las pruebas hechas de los comandos de red en el cmd de Windows con sus respectivas imágenes, además, de suministrar un análisis de los resultados obtenidos, explicaciones de su uso y por ultimo su funcionamiento.
 
+
 ## 1.1.1 Ipconfig
 
 Muestra todos los valores actuales de la configuración TCP/IP, además, actualiza la configuración del Protocolo de configuración dinámica de host (DHCP) y del Sistema de nombres de dominio (DNS). Se puede usar sin parámetros, en este caso muestra la IPv4, IPv6, mascara de subred y la puerta de enlace predeterminada [5].
@@ -28,6 +29,7 @@ _En está imagen se muestra la información completa del TCP/IP._
 ![Ipconfigprueba#3](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Ipconfigprueba-%233.PNG?raw=true)
 
 _En está imagen se muestra la que ocurre al hacer `ipconfig -displaydns`._
+
 
 ## 1.1.2 Ping
 
@@ -59,9 +61,10 @@ En estás dos pruebas podemos apreciar como hacemos uso de `ping -n` y de `ping 
 
 ![Pingprueba#3](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Pingprueba-%233.PNG?raw=true)
 
+
 ## 1.1.3 Tracert
 
-Este comando sirve para hacer diagnósticos , su uso es para determinar la ruta de acceso a un destino mediante envío de mensajes de solicitud de eco del protocolo ICMP o mensajes ICMPv6, con períodos de vida que aumentan incrementalmente [5].
+Este comando sirve para hacer diagnósticos , su uso es para determinar la ruta de acceso a un destino mediante envío de mensajes de solicitud de eco del protocolo ICMP o mensajes ICMPv6, con períodos de vida que aumentan incrementalmente [7].
 
 Cuando se utiliza sin parámetros, se obtendrá la lista de estos, con una explicación de su funcionamiento.
 
@@ -73,18 +76,17 @@ La sintaxis completa del comando es:
 
 Sus parámetros se usan para cambiar ciertas características del mensaje o la dirección de origen, algunas de nuestras pruebas fueron:
 
-* `tracert google.com.co`: Envía los paquetes al host de google, nos muestra el recorrido que hizo hasta llegar al destino, con sus tiempos en milisegundos.
+* `tracert google.com.co`: Envía los paquetes al host de google, nos muestra el recorrido que hizo hasta llegar al destino, con sus tiempos en milisegundos [7].
 
 ![tracertprueba#2](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Tracerprueba-%232.PNG?raw=true)
 
-* `tracert -h 50 google.com.co`: Especifica el número máximo de saltos en la ruta de acceso [5].
+* `tracert -h 50 google.com.co`: Especifica el número máximo de saltos en la ruta de acceso [7].
 
 ![tracertprueba-3#](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Tracerprueba-%233.PNG?raw=true)
 
-* `tracert -w 3000 google.com.co`; Especifica la cantidad de tiempo en milisegundos que se esperará a que se reciba el tiempo ICMP superado o el mensaje de respuesta eco. Si no se recibe en el tiempo, se muestra un "*". El tiempo por default es de 4 segundos.
+* `tracert -w 3000 google.com.co`; Especifica la cantidad de tiempo en milisegundos que se esperará a que se reciba el tiempo ICMP superado o el mensaje de respuesta eco. Si no se recibe en el tiempo, se muestra un "*". El tiempo por default es de 4 segundos [7].
 
 ![tracertprueba#3](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Tracertprueba-%234.PNG?raw=true)
-
 
 
 ## 1.1.4 Netstat
