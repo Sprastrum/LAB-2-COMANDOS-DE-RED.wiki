@@ -27,8 +27,15 @@ Cuando se obtiene la respuesta "Tiempo de espera agotado para esta solicitud" se
 ## 2.1.3. Ejercicio 3
 
 ### Problema
+Un administrador de red digita el comando de red mostrado en la siguiente figura. Explique el significado de: (1) bytes=32, (2)tiempo=7ms, y (3)TTL=64.
+
+![ejercicio3](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Ejercicio3.PNG?raw=true)
 
 ### Respuesta
+El significado de:
+* (1) es el tamaño en bytes que tiene el mensaje. Podemos cambiar el tamaño con el parámetro `-l [Tamaño]`, por default es 32, el máximo es  65.527.
+* (2) es el tiempo en que el mensaje es enviado al destino hasta que regresa al origen, este valor esta dado en milisegundos.
+* (3) es el tiempo de vida del paquete enviado, esto sirve para evitar que este el paquete se envié indefinidamente. Se puede modificar el TTL con el comando `-i [TTL]`.
 
 ## 2.1.4. Ejercicio 4
 
