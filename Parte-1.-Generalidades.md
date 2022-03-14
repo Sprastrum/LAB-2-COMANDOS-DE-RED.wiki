@@ -91,7 +91,7 @@ Sus parámetros se usan para cambiar ciertas características del mensaje o la d
 
 ## 1.1.4 Netstat
 
-Este comando muestra las conexiones TCP activas, los puertos en los que escucha el equipo, las estadísticas ethernet, la tabla de enrutamiento IP, las estadísticas IPv4 y las estadísticas de IPv6 [6]. Al usarlo sin ningún parámetro se ve esto:
+Este comando muestra las conexiones TCP activas, los puertos en los que escucha el equipo, las estadísticas ethernet, la tabla de enrutamiento IP, las estadísticas IPv4 y las estadísticas de IPv6 [6]. Este comando es básico como `ping` e importante, algunos de los elementos que muestran son las estadísticas de tráfico, las conexiones abiertas, y las que se están cerrando o restableciendo. Si muchos de estas conexiones se hacen un crecimiento inusual puede deberse a un grave error o a un ataque externo [1]. Al usarlo sin ningún parámetro se ve esto:
 
 ![netstatprueba#1](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Netstatorueba-%231.PNG?raw=true)
 
@@ -102,11 +102,25 @@ La sintaxis del comando es:
 > netstat [-a] [-b] [-e] [-n] [-o] [-p <Protocol>] [-r] [-s] [<interval>]
 
 Algunos de los parámetros que usamos para las pruebas fueron:
-* `netstat -e -s`: Nos muestra estadísticas del ethernet, entre estos los bytes y paquetes enviados y recibidos [3], además, también de todos los protocolos activos [6].
+* `netstat -e -s`: Nos muestra estadísticas del ethernet, entre estos los bytes y paquetes enviados y recibidos `-e` [3], además, también de todos los protocolos activos cada uno con sus propios elementos `-s` [6].
 
 ![netstatprueba#2](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Netstatprueba-%232.PNG?raw=true)}
 
-*
+* `netstat -s -p tcp`: Muestra las conexiones del protocolo especificado, en este caso **TCP**. Organizadas de tal manera que cada uno tenga su espacio [3].
+
+![netstatprueba#3](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Netstatprueba-%233.PNG?raw=true)
+
+* `netstat -o`: Muestra la información de todas las conexiones junto a su IP [6].
+
+![netstatprueba#4](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Netstatprueba-%234.PNG?raw=true)
+
+* `netstat -n [Segundos]`: Muestra el número de conexiones activas, sin embargo, lo expresa de forma numérica [6]. Si ponemos un número como valor de la extensión, al parecer se hará el comando cada número de segundos igual al valor, para detenerlo hay que hacer Ctrl+C.
+
+![netstatprueba#5](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Netstatorueba-%236.PNG?raw=true)
+
+Nota: Por ultimo, falta aclarar que se pueden combinar estos comandos de esta forma [3]:
+
+> `netstat -no` - `netstat -an` - `netstat -ano`
 
 ## 1.1.5
 
