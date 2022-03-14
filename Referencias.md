@@ -8,4 +8,6 @@
 
 * <div class="csl-entry">[5]. Microsoft. (2022, March 7). <i>ipconfig | Microsoft Docs</i>. https://docs.microsoft.com/es-es/windows-server/administration/windows-commands/ipconfig</div>
 
-* <div class="csl-entry">[6]. Microsoft. (2022, March 7). <i>netstat | Microsoft Docs</i>. https://docs.microsoft.com/es-es/windows-server/administration/windows-commands/netstat</div>
+* <div class="csl-entry">[6]. Microsoft. (2022, March 7). <i>netstat | Microsoft Docs</i>. https://docs.microsoft.com/es-es/windows-server/administration/windows-commands/tracert</div>
+
+* <div class="csl-entry">[7]. Microsoft. (2022, March 7). <i>tracert | Microsoft Docs</i>. https://docs.microsoft.com/es-es/windows-server/administration/windows-commands/netstat</div>
