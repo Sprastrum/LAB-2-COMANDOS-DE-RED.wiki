@@ -61,9 +61,35 @@ En estás dos pruebas podemos apreciar como hacemos uso de `ping -n` y de `ping 
 
 ## 1.1.3 Tracert
 
+Este comando sirve para hacer diagnósticos , su uso es para determinar la ruta de acceso a un destino mediante envío de mensajes de solicitud de eco del protocolo ICMP o mensajes ICMPv6, con períodos de vida que aumentan incrementalmente [5].
 
+Cuando se utiliza sin parámetros, se obtendrá la lista de estos, con una explicación de su funcionamiento.
 
-## 1.1.4
+![tracertprueba#1](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Tracerprueba-%231.PNG?raw=true)
+
+La sintaxis completa del comando es:
+
+> tracert [/d] [/h <maximumhops>] [/j <hostlist>] [/w <timeout>] [/R] [/S <srcaddr>] [/4][/6] <targetname>
+
+Sus parámetros se usan para cambiar ciertas características del mensaje o la dirección de origen, algunas de nuestras pruebas fueron:
+
+* `tracert google.com.co`: Envía los paquetes al host de google, nos muestra el recorrido que hizo hasta llegar al destino, con sus tiempos en milisegundos. 
+* `tracert -h 50 google.com.co`: Especifica el número máximo de saltos en la ruta de acceso [5].
+* `tracert -w 3000 google.com.co`; Especifica la cantidad de tiempo en milisegundos que se esperará a que se reciba el tiempo ICMP superado o el mensaje de respuesta eco. Si no se recibe en el tiempo, se muestra un "*". El tiempo por default es de 4 segundos.
+
+![tracertprueba#2](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Tracerprueba-%232.PNG?raw=true)
+
+![tracertprueba-3#](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Tracerprueba-%233.PNG?raw=true)
+
+![tracertprueba#3](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Tracertprueba-%234.PNG?raw=true)
+
+## 1.1.4 Netstat
+
+Este comando muestra las conexiones TCP activas, los puertos en los que escucha el equipo, las estadísticas ethernet, la tabla de enrutamiento IP, las estadísticas IPv4 y las estadísticas de IPv6 [6]. Al usarlo sin ningún parámetro se ve esto:
+
+![netstatprueba#1](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Netstatorueba-%231.PNG?raw=true)
+
+Estos son todos los protocolos TCP activos en el equipo [6].
 
 ## 1.1.5
 
