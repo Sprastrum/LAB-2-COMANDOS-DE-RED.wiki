@@ -46,6 +46,7 @@ El significado de:
 ## 2.1.5. Ejercicio 5
 
 ### Problema
+Un administrador de red digita el comando de red mostrado en la siguiente figura. ¿Para qué sirve esa información? ¿Realiza la misma función de netstat –p TCP?
 
 ### Respuesta
 
