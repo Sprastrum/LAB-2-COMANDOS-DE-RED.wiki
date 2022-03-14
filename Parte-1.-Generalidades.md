@@ -73,15 +73,19 @@ La sintaxis completa del comando es:
 
 Sus parámetros se usan para cambiar ciertas características del mensaje o la dirección de origen, algunas de nuestras pruebas fueron:
 
-* `tracert google.com.co`: Envía los paquetes al host de google, nos muestra el recorrido que hizo hasta llegar al destino, con sus tiempos en milisegundos. 
-* `tracert -h 50 google.com.co`: Especifica el número máximo de saltos en la ruta de acceso [5].
-* `tracert -w 3000 google.com.co`; Especifica la cantidad de tiempo en milisegundos que se esperará a que se reciba el tiempo ICMP superado o el mensaje de respuesta eco. Si no se recibe en el tiempo, se muestra un "*". El tiempo por default es de 4 segundos.
+* `tracert google.com.co`: Envía los paquetes al host de google, nos muestra el recorrido que hizo hasta llegar al destino, con sus tiempos en milisegundos.
 
 ![tracertprueba#2](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Tracerprueba-%232.PNG?raw=true)
 
+* `tracert -h 50 google.com.co`: Especifica el número máximo de saltos en la ruta de acceso [5].
+
 ![tracertprueba-3#](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Tracerprueba-%233.PNG?raw=true)
 
+* `tracert -w 3000 google.com.co`; Especifica la cantidad de tiempo en milisegundos que se esperará a que se reciba el tiempo ICMP superado o el mensaje de respuesta eco. Si no se recibe en el tiempo, se muestra un "*". El tiempo por default es de 4 segundos.
+
 ![tracertprueba#3](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Tracertprueba-%234.PNG?raw=true)
+
+
 
 ## 1.1.4 Netstat
 
@@ -90,6 +94,17 @@ Este comando muestra las conexiones TCP activas, los puertos en los que escucha 
 ![netstatprueba#1](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Netstatorueba-%231.PNG?raw=true)
 
 Estos son todos los protocolos TCP activos en el equipo [6].
+
+La sintaxis del comando es:
+
+> netstat [-a] [-b] [-e] [-n] [-o] [-p <Protocol>] [-r] [-s] [<interval>]
+
+Algunos de los parámetros que usamos para las pruebas fueron:
+* `netstat -e -s`: Nos muestra estadísticas del ethernet, entre estos los bytes y paquetes enviados y recibidos [3], además, también de todos los protocolos activos [6].
+
+![netstatprueba#2](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Netstatprueba-%232.PNG?raw=true)}
+
+*
 
 ## 1.1.5
 
