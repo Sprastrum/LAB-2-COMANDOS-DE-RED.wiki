@@ -57,11 +57,11 @@ Un administrador de red digita el comando de red mostrado en la siguiente figura
 ![ejercicio5](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Ejercicio5.PNG?raw=true)
 
 ### Respuesta
-* **Destino de Red:** Representa un rango de direcciones Host y algunas veces de rango de direcciones de red y también Host.
-* **Mascara de red:** Es una combinación de Bits que sirve para ámbito de una red de ordenadores, su función principal es indicar la dirección IP del numero de la red.
-* **Puerta de Acceso:** Es el dispositivo que actúa de Interfaz entre aparatos y dispositivos el cual logra una conexión entre estos donde permite compartir recursos entre distintos ordenadores.
-* **Interfaz:** Sirve para nombrar ya sea una conexión funcional entre dos sistemas ya sea programas, dispositivos o componentes de cualquier tipo.
-* **Métrica:** Es un valor que se asigna a una ruta IP para una interfaz de red en particular que identifica el costo así sea con el uso de esa ruta.
+* **Destino de Red:** Representa un rango de direcciones Host y algunas veces de rango de direcciones de red y también Host [8].
+* **Mascara de red:** Es una combinación de Bits que sirve para ámbito de una red de ordenadores, su función principal es indicar la dirección IP del numero de la red [9].
+* **Puerta de Acceso:** Es el dispositivo que actúa de Interfaz entre aparatos y dispositivos el cual logra una conexión entre estos donde permite compartir recursos entre distintos ordenadores [10].
+* **Interfaz:** Sirve para nombrar ya sea una conexión funcional entre dos sistemas ya sea programas, dispositivos o componentes de cualquier tipo [11].
+* **Métrica:** Es un valor que se asigna a una ruta IP para una interfaz de red en particular que identifica el costo así sea con el uso de esa ruta [12].
 
 ## 2.1.6 Ejercicio 6
 
