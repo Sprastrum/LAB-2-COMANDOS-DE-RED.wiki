@@ -25,3 +25,5 @@ En conclusión, el laboratorio nos hizo estudiar bastante sobre los comandos que
 * <div class="csl-entry">[11]. IBM. (2021, April 12). <i>Interfaces de red TCP/IP - Documentación de IBM</i>. https://www.ibm.com/docs/es/aix/7.2?topic=protocol-tcpip-network-interfaces</div>
 
 * <div class="csl-entry">[12]. Microsoft. (2021, December 1). <i>La característica Métrica automática para rutas IPv4 - Windows Server | Microsoft Docs</i>. https://docs.microsoft.com/es-es/troubleshoot/windows-server/networking/automatic-metric-for-ipv4-routes</div>
+
+* <div class="csl-entry">[13]. Esgeeks. (n.d.). <i>10+ Comandos de Red para la terminal Linux - EsGeeks</i>. Retrieved March 13, 2022, from https://esgeeks.com/10-comandos-de-red-para-la-terminal-linux/</div>
