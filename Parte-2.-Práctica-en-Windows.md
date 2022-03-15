@@ -77,6 +77,6 @@ Un administrador de red digita el comando de red mostrado en la siguiente figura
 ### Problema
 Un administrador de red digita el comando de red mostrado en la siguiente figura. ¿Qué significa Traza? ¿Qué indica el número de saltos? ¿Qué significa el <1 ms en cada salto? ¿Para qué se realiza una Traza?¿En qué momento es útil utilizar el comando Tracert?
 
-### Respuesta
-
 ![ejercicio7](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Ejercicio7.PNG?raw=true)
+
+### Respuesta
