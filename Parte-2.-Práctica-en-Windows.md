@@ -72,6 +72,12 @@ Un administrador de red digita el comando de red mostrado en la siguiente figura
 
 ### Respuesta
 
+La informacion que se muestra por el comando netstat es util cuando se requiere monitoriar las conexiones dentro de la red, haciendo que se pueda resolver un problema si se detecta, ya que tambien permite configurar.
+
+The netstat -p TCP  hace lo mismo pero con la diferencia que solo va a mostrar especificamente a el protocolo de TCP, muestra una lista de las conexiones de la red pero TCP.
+![image](https://user-images.githubusercontent.com/78180258/158310351-936efd26-8347-4149-877a-a7de535491f5.png)
+
+
 ## 2.1.7 Ejercicio 7
 
 ### Problema
@@ -80,3 +86,13 @@ Un administrador de red digita el comando de red mostrado en la siguiente figura
 ![ejercicio7](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Ejercicio7.PNG?raw=true)
 
 ### Respuesta
+
+Una traza es una captura de todo el tráfico de red que se envía y se recibe entre dos o más puntos de la red (un teléfono, un ordenador, un router, etc.) de forma que se pueda ver qué se envía y se recibe.
+
+El numero de saltos indica la cantidad de veces que tuvo que moverse entre la nube de redes o dispositivos que estan conectados entre si hata llegar a la direccion deseada o pagina web que se muestra, que en este caso no hay comunicacion.
+
+1 ms significa que el retraso es de 0,001 segundos.
+
+una traza se realiza para ver en que contexto se encuentra el dispositivo que estamos viendo.
+
+El comando tracert es util cuando debemos saber el camino que esta tomando un paquete y cuanto tiempo esta durando, esto ayuda a localizar si hay algun nodo o punto con fallas mientras se quiere llegar a un destino, o si existe un bucle de enrutamiento que no permite llegar.
