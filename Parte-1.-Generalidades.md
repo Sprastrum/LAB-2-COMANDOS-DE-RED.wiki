@@ -160,8 +160,18 @@ En este protocolo podremos utilizarlo cuando necesitemos hacer cambios o modific
 ## 1.1.10 Nbtstat
 
 Es una herramienta de diagnostico de NetBios sobre TCP/IP, esta diseñada para ayudar en la resolucion de problemas de nombres de NetBios.
-
+![image](https://user-images.githubusercontent.com/78180258/158309004-37c70a78-59f8-42eb-a9de-ef539999cbd2.png)
 
 ## 1.1.11 netsh
 
+Este comando se utiliza cuando se quiere mostrar o modificar la configuracion de la red de una computadora mientras se esta en uso o corriendo.
+
+
 ## 1.1.12 getmac
+
+Este comando es utilizado para obtener informacion sobre la direccion fisica del adaptador de red o de la tarjeta de interfaz de red que se este utilizando, existen otras maneras de obtenerla como utilizar el comando Ipconfig /all, etc.
+
+![image](https://user-images.githubusercontent.com/78180258/158309359-2b7e0c9e-943f-42e4-b7db-470977924a41.png)
+
+![image](https://user-images.githubusercontent.com/78180258/158309510-af4b49b8-dfaa-4af7-97a5-7ede5b176985.png)
+
