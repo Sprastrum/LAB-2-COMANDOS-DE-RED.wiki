@@ -40,24 +40,35 @@ El significado de:
 ## 2.1.4. Ejercicio 4
 
 ### Problema
+Un administrador de red digita el comando de red mostrado en la siguiente figura. ¿Qué direcciones IP y físicas se muestran en la figura? ¿Qué significa direccionamiento dinámico?
 
 ### Respuesta
+* **Direcciones IP:** Interfaz 192.168.1.213 (192.168.1.1-192.168.1.229) son las asignadas a los dispositivos conectados a la red virtual, los últimos dígitos cambian ya que debe determinar la ubicación a donde se deben enviar. Las direcciones físicas : Interfaz 0x2 (00-0c-f1-86-5e-b9 00-80-ad-04-4e-29) esta dirección nunca cambiara, siempre será la misma sin importar donde se encuentre el Host.
+
+* **Direccionamiento Dinámico:** es el que nos ofrece una IP que con el tiempo se va cambiando y esto le da la posibilidad a los ISP de ofrecer mas líneas de internet de las que pueden soportar.
 
 ## 2.1.5. Ejercicio 5
+
+### Problema
+Un administrador de red digita el comando de red mostrado en la siguiente figura. Explique los términos Destino de red, Máscara de red, Puerta de acceso, Interfaz, Métrica.
+
+### Respuesta
+* **Destino de Red:** Representa un rango de direcciones Host y algunas veces de rango de direcciones de red y también Host.
+* **Mascara de red:** Es una combinación de Bits que sirve para ámbito de una red de ordenadores, su función principal es indicar la dirección IP del numero de la red.
+* **Puerta de Acceso:** Es el dispositivo que actúa de Interfaz entre aparatos y dispositivos el cual logra una conexión entre estos donde permite compartir recursos entre distintos ordenadores.
+* **Interfaz:** Sirve para nombrar ya sea una conexión funcional entre dos sistemas ya sea programas, dispositivos o componentes de cualquier tipo.
+* **Métrica:** Es un valor que se asigna a una ruta IP para una interfaz de red en particular que identifica el costo así sea con el uso de esa ruta.
+
+## 2.1.6. Ejercicio 6
 
 ### Problema
 Un administrador de red digita el comando de red mostrado en la siguiente figura. ¿Para qué sirve esa información? ¿Realiza la misma función de netstat –p TCP?
 
 ### Respuesta
 
-## 2.1.6. Ejercicio 6
-
-### Problema
-
-### Respuesta
-
 ## 2.1.7. Ejercicio 7
 
 ### Problema
+Un administrador de red digita el comando de red mostrado en la siguiente figura. ¿Qué significa Traza? ¿Qué indica el número de saltos? ¿Qué significa el <1 ms en cada salto? ¿Para qué se realiza una Traza?¿En qué momento es útil utilizar el comando Tracert?
 
 ### Respuesta
