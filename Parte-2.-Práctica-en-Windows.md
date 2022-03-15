@@ -2,7 +2,7 @@
 
 En está sección se mostraran las preguntas con sus respectivas figuras, sacadas de la guía de apoyo suministrada:
 
-## 2.1.1. Ejercicio 1
+## 2.1.1 Ejercicio 1
 
 ### Problema
 Un administrador de red digita el comando de red mostrado en la siguiente figura. ¿Qué significa la dirección de red que se encuentra entre los corchetes?
@@ -14,7 +14,7 @@ La dirección de red que se muestra entre los corchetes es la IP del destino, en
 
 ![Respuesta1](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Respuesta1.PNG?raw=true)
 
-## 2.1.2. Ejercicio 2
+## 2.1.2 Ejercicio 2
 
 ### Problema
 Un administrador de red digita el comando de red mostrado en la siguiente figura. ¿Qué quiere decir Tiempo de espera agotado para esta solicitud?
@@ -24,7 +24,7 @@ Un administrador de red digita el comando de red mostrado en la siguiente figura
 ### Respuesta
 Cuando se obtiene la respuesta "Tiempo de espera agotado para esta solicitud" se refiere a que no obtuvimos respuesta al mensaje que enviamos y se perdió, lo podemos deducir por la cantidad de mensajes que se enviaron y perdieron, siendo un 100% de perdida, esto puede a deberse a muchas razones.
 
-## 2.1.3. Ejercicio 3
+## 2.1.3 Ejercicio 3
 
 ### Problema
 Un administrador de red digita el comando de red mostrado en la siguiente figura. Explique el significado de: (1) bytes=32, (2)tiempo=7ms, y (3)TTL=64.
@@ -37,7 +37,7 @@ El significado de:
 * (2) es el tiempo en que el mensaje es enviado al destino hasta que regresa al origen, este valor esta dado en milisegundos.
 * (3) es el tiempo de vida del paquete enviado, esto sirve para evitar que este el paquete se envié indefinidamente. Se puede modificar el TTL con el comando `-i [TTL]`.
 
-## 2.1.4. Ejercicio 4
+## 2.1.4 Ejercicio 4
 
 ### Problema
 Un administrador de red digita el comando de red mostrado en la siguiente figura. ¿Qué direcciones IP y físicas se muestran en la figura? ¿Qué significa direccionamiento dinámico?
@@ -49,7 +49,7 @@ Un administrador de red digita el comando de red mostrado en la siguiente figura
 
 * **Direccionamiento Dinámico:** es el que nos ofrece una IP que con el tiempo se va cambiando y esto le da la posibilidad a los ISP de ofrecer mas líneas de internet de las que pueden soportar.
 
-## 2.1.5. Ejercicio 5
+## 2.1.5 Ejercicio 5
 
 ### Problema
 Un administrador de red digita el comando de red mostrado en la siguiente figura. Explique los términos Destino de red, Máscara de red, Puerta de acceso, Interfaz, Métrica.
@@ -63,7 +63,7 @@ Un administrador de red digita el comando de red mostrado en la siguiente figura
 * **Interfaz:** Sirve para nombrar ya sea una conexión funcional entre dos sistemas ya sea programas, dispositivos o componentes de cualquier tipo.
 * **Métrica:** Es un valor que se asigna a una ruta IP para una interfaz de red en particular que identifica el costo así sea con el uso de esa ruta.
 
-## 2.1.6. Ejercicio 6
+## 2.1.6 Ejercicio 6
 
 ### Problema
 Un administrador de red digita el comando de red mostrado en la siguiente figura. ¿Para qué sirve esa información? ¿Realiza la misma función de netstat –p TCP?
@@ -72,7 +72,7 @@ Un administrador de red digita el comando de red mostrado en la siguiente figura
 
 ### Respuesta
 
-## 2.1.7. Ejercicio 7
+## 2.1.7 Ejercicio 7
 
 ### Problema
 Un administrador de red digita el comando de red mostrado en la siguiente figura. ¿Qué significa Traza? ¿Qué indica el número de saltos? ¿Qué significa el <1 ms en cada salto? ¿Para qué se realiza una Traza?¿En qué momento es útil utilizar el comando Tracert?
