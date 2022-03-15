@@ -1,4 +1,4 @@
-# 4.1. Conclusiones
+# 4.1. Conclusiones Generales
 En conclusión, el laboratorio nos hizo estudiar bastante sobre los comandos que podemos encontrar en el cmd de Windows y Linux, no solo en su ámbito pedagógico, sino profesional. Al leer las extensas documentaciones que hay en la web, podemos deducir que este tema es demasiado complejo y vasto. Gracias a esta actividad, logramos descubrir formas de monitorizar la red en que esta nuestros equipos, además, de lo que ocurre con nuestro ordenador desde la perspectiva de los mensajes ICMP, ver las grandes listas de conexiones que hay funcionando a la vez, nos da una perspectiva panorámica para conocer y experimentar más de este tema.
 
 # 4.2. Referencias
