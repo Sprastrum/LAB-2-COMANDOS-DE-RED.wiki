@@ -42,6 +42,8 @@ El significado de:
 ### Problema
 Un administrador de red digita el comando de red mostrado en la siguiente figura. ¿Qué direcciones IP y físicas se muestran en la figura? ¿Qué significa direccionamiento dinámico?
 
+![ejercicio4](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Ejercicio4.PNG?raw=true)
+
 ### Respuesta
 * **Direcciones IP:** Interfaz 192.168.1.213 (192.168.1.1-192.168.1.229) son las asignadas a los dispositivos conectados a la red virtual, los últimos dígitos cambian ya que debe determinar la ubicación a donde se deben enviar. Las direcciones físicas : Interfaz 0x2 (00-0c-f1-86-5e-b9 00-80-ad-04-4e-29) esta dirección nunca cambiara, siempre será la misma sin importar donde se encuentre el Host.
 
@@ -51,6 +53,8 @@ Un administrador de red digita el comando de red mostrado en la siguiente figura
 
 ### Problema
 Un administrador de red digita el comando de red mostrado en la siguiente figura. Explique los términos Destino de red, Máscara de red, Puerta de acceso, Interfaz, Métrica.
+
+![ejercicio5](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Ejercicio5.PNG?raw=true)
 
 ### Respuesta
 * **Destino de Red:** Representa un rango de direcciones Host y algunas veces de rango de direcciones de red y también Host.
@@ -64,6 +68,8 @@ Un administrador de red digita el comando de red mostrado en la siguiente figura
 ### Problema
 Un administrador de red digita el comando de red mostrado en la siguiente figura. ¿Para qué sirve esa información? ¿Realiza la misma función de netstat –p TCP?
 
+![ejercicio6](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Ejercicio6.PNG?raw=true)
+
 ### Respuesta
 
 ## 2.1.7. Ejercicio 7
@@ -72,3 +78,5 @@ Un administrador de red digita el comando de red mostrado en la siguiente figura
 Un administrador de red digita el comando de red mostrado en la siguiente figura. ¿Qué significa Traza? ¿Qué indica el número de saltos? ¿Qué significa el <1 ms en cada salto? ¿Para qué se realiza una Traza?¿En qué momento es útil utilizar el comando Tracert?
 
 ### Respuesta
+
+![ejercicio7](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Ejercicio7.PNG?raw=true)
