@@ -122,18 +122,46 @@ Nota: Por ultimo, falta aclarar que se pueden combinar estos comandos de esta fo
 
 > `netstat -no` - `netstat -an` - `netstat -ano`
 
-## 1.1.5
+## 1.1.5 PathPing
 
-## 1.1.6
+Pathping nos permite obtener informacion detallada acerca de la latencia de la red y tambien sobre la perdida de paquetes entre la direccion de origen y la direccion destino.
 
-## 1.1.7
+Uso: pathping   [-g lista_host] [-h saltos_máx] [-i dirección] [-n]
+                [-p período] [-q núm_consultas] [-w tiempo_espera]
+                [-4] [-6] nombre_destino
+Opciones:
+    -g lista_host    Ruta de origen no estricta en la lista de host.
+    -h saltos_máx    Número máximo de saltos para buscar en el destino.
+    -i dirección     Utilizar la dirección de origen especificada.
+    -n               No resolver direcciones como nombres
 
-## 1.1.8
 
-## 1.1.9
+## 1.1.6 Telnet
 
-## 1.1.10
+Telnet es un protocolo TCP/IP que permite acceder a equipos remotamente, podremos tambien acceder e iniciar sesión en un ordenador remoto, teniendo acceso a los datos disponibles de ese equipo.
 
-## 1.1.11
+## 1.1.7 Net
 
-## 1.1.12
+El comando de NET es utilizado para casi cualquier aspecto de una red y sus configuraciones, esto incluye la red de impresoras, red de usuarios, etc.
+Tener en cuenta que usar "net" solo, te indicara una serie de comandos que puedes utilizar derivados de net, por ejemplo, net computer para agregar o quitar un pc del dominio.
+![image](https://user-images.githubusercontent.com/78180258/158308248-7c733b2b-1859-4dd9-b45b-318671866859.png)
+
+## 1.1.8 Route
+
+El comando Route permite El comando ruta le permite realizar entradas manuales en las tablas de enrutamiento de la red. El comando de ruta distingue entre rutas a hosts y rutas a redes al interpretar la dirección de red de la variable Destino, que se puede especificar por nombre simbólico o dirección numérica.
+
+![image](https://user-images.githubusercontent.com/78180258/158308279-e3ca87d2-9504-438f-82c4-42e22f01ab9a.png)
+
+## 1.1.9 Arp
+En este protocolo podremos utilizarlo cuando necesitemos hacer cambios o modificaciones en la cache the las direcciones locales, en donde se encuentran las mas recientes direcciones fisicas de algunas ips de las host.
+![image](https://user-images.githubusercontent.com/78180258/158308651-78988ec6-3bf0-4eb6-923d-86980d45e601.png)
+
+
+## 1.1.10 Nbtstat
+
+Es una herramienta de diagnostico de NetBios sobre TCP/IP, esta diseñada para ayudar en la resolucion de problemas de nombres de NetBios.
+
+
+## 1.1.11 netsh
+
+## 1.1.12 getmac
