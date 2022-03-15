@@ -66,7 +66,7 @@ Un administrador de red digita el comando de red mostrado en la siguiente figura
 ## 2.1.6 Ejercicio 6
 
 ### Problema
-Un administrador de red digita el comando de red mostrado en la siguiente figura. ¿Para qué sirve esa información? ¿Realiza la misma función de netstat –p TCP?
+Un administrador de red digita el comando de red mostrado en la siguiente figura. ¿Para qué sirve esa información? ¿Realiza la misma función de `netstat –p TCP`?
 
 ![ejercicio6](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Ejercicio6.PNG?raw=true)
 
@@ -75,7 +75,7 @@ Un administrador de red digita el comando de red mostrado en la siguiente figura
 ## 2.1.7 Ejercicio 7
 
 ### Problema
-Un administrador de red digita el comando de red mostrado en la siguiente figura. ¿Qué significa Traza? ¿Qué indica el número de saltos? ¿Qué significa el <1 ms en cada salto? ¿Para qué se realiza una Traza?¿En qué momento es útil utilizar el comando Tracert?
+Un administrador de red digita el comando de red mostrado en la siguiente figura. ¿Qué significa Traza? ¿Qué indica el número de saltos? ¿Qué significa el <1 ms en cada salto? ¿Para qué se realiza una Traza?¿En qué momento es útil utilizar el comando `tracert`?
 
 ![ejercicio7](https://github.com/Sprastrum/LAB-2-COMANDOS-DE-RED/blob/master/Imagen/Ejercicio7.PNG?raw=true)
 
